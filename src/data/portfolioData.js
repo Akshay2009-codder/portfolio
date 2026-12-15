@@ -7,7 +7,7 @@ export const PROFILE = {
   github: "https://github.com/Akshay2009-codder",
   githubHandle: "Akshay2009-codder",
   linkedin: "https://www.linkedin.com/in/akshay-dhumda-bbaa34377",
-  resumePath: "/Akshay_Dhumda_ML_Engineer_Resume.pdf",
+  resumePath: "/resume.pdf",
   location: "Palanpur, Gujarat, India",
   spi: "9.12",
   cgpa: "8.83",
