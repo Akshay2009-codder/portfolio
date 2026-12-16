@@ -335,14 +335,14 @@ export const CERTIFICATES = [
   },
   {
     id: "gtu-ibm-sbtp",
-    title: "GTU–IBM SkillsBuild AI Training (60 Hours)",
-    issuer: "BharatCares (CSRBOX) × IBM SkillsBuild",
+    title: "GTU–IBM SkillsBuild AI Training (BharatCares × IBM)",
+    issuer: "BharatCares (SMTK Trust) × IBM",
     date: "15 – 30 June 2026",
-    image: null,
+    image: "/certificates/ibm-bharatcares-ai-training-2026.png",
     color: "#096EB4",
     badgeText: "AI Training",
     description:
-      "Completed the 60-hour summer training program in AI, Data Science, and Agentic Systems.",
+      "Completed Skill Based Training in AI, Data Science & Agentic Systems (15th–30th June 2026) under Mr. Tushar Khandelwal, organized by BharatCares in collaboration with IBM.",
   },
   {
     id: "ibm-ai-fundamentals",
