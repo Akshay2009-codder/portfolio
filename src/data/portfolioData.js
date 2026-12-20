@@ -312,6 +312,17 @@ export const CERTIFICATES = [
       "Awarded 1st Rank in the Information Technology category at the 'Innovative Idea / Project Exhibition' under New Palanpur for New India 3.0.",
   },
   {
+    id: "gtu-ibm-sbtp",
+    title: "GTU–IBM SkillsBuild AI Training (BharatCares × IBM)",
+    issuer: "BharatCares (SMTK Trust) × IBM",
+    date: "15 – 30 June 2026",
+    image: "/certificates/ibm-bharatcares-ai-training-2026.png",
+    color: "#096EB4",
+    badgeText: "AI Training",
+    description:
+      "Completed Skill Based Training in AI, Data Science & Agentic Systems (15th–30th June 2026) under Mr. Tushar Khandelwal, organized by BharatCares in collaboration with IBM.",
+  },
+  {
     id: "ssip-new-india-4",
     title: "SSIP Certificate — New Palanpur for New India 4.0",
     issuer: "SSIP • Govt. Polytechnic Palanpur",
@@ -332,17 +343,6 @@ export const CERTIFICATES = [
     badgeText: "SSIP 3.0",
     description:
       "Certificate of Participation in the 'Innovative Idea / Project Exhibition' under New Palanpur for New India 3.0.",
-  },
-  {
-    id: "gtu-ibm-sbtp",
-    title: "GTU–IBM SkillsBuild AI Training (BharatCares × IBM)",
-    issuer: "BharatCares (SMTK Trust) × IBM",
-    date: "15 – 30 June 2026",
-    image: "/certificates/ibm-bharatcares-ai-training-2026.png",
-    color: "#096EB4",
-    badgeText: "AI Training",
-    description:
-      "Completed Skill Based Training in AI, Data Science & Agentic Systems (15th–30th June 2026) under Mr. Tushar Khandelwal, organized by BharatCares in collaboration with IBM.",
   },
   {
     id: "ibm-ai-fundamentals",
